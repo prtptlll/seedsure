@@ -18,7 +18,7 @@ Sign in by picking a demo farmer or reviewer. Delete `backend/seedsure.db` and `
 
 ## Live
 **https://seedsure.vercel.app**: Vercel (static frontend + FastAPI as a Python function at `/api`) with Neon PostgreSQL (`seedsure-db`, env `DATABASE_URL`).
-Redeploy from this folder with `vercel deploy --prod`. Evidence files are stored in Postgres (uploads are capped at 4 MB; the app shrinks larger photos first).
+Every push to `main` on GitHub deploys to production automatically (other branches get preview URLs). Manual deploy: `vercel deploy --prod`. Evidence files are stored in Postgres (uploads are capped at 4 MB; the app shrinks larger photos first).
 The demo data seeds itself on first request. Anyone with the link can sign in as any demo user, so don't upload real personal data.
 
 ## Tests
