@@ -1,0 +1,6 @@
+fastapi>=0.115
+sqlalchemy>=2.0
+python-multipart>=0.0.9
+fpdf2>=2.8
+pillow>=10
+psycopg[binary]>=3.2

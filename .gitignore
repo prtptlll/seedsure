@@ -1,0 +1,12 @@
+# deps / builds
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+# local data (demo DB and files are re-created on start)
+backend/seedsure.db
+backend/storage/
+# local tool / host config
+.vercel/
+.claude/
+.env*

@@ -1,0 +1,3 @@
+{ "name": "SEEDSURE", "short_name": "SEEDSURE", "start_url": "/", "display": "standalone",
+  "background_color": "#f6f4ee", "theme_color": "#1f5f3a",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
